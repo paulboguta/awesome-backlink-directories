@@ -86,6 +86,7 @@ Not every directory is worth your time. This list is filtered to **directories t
 - **[Hive Index](https://thehiveindex.com)** · DA 31 · dofollow · free
 - **[GrowthJunkie](https://growthjunkie.com)** · DR 25 · dofollow · free
 - **[Nocode Devs](https://www.nocodedevs.com)** · DA 22 · dofollow · free
+- **[Findstack](https://www.findstack.com)** · dofollow on paid plans · free + paid tier — B2B software directory with reviews and comparisons; free listings are reviewed.
 
 ## Software Review Sites
 
