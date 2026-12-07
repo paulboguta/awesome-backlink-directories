@@ -115,6 +115,7 @@ Not every directory is worth your time. This list is filtered to **directories t
 - **[Easy With AI](https://easywithai.com)** · DA 27 · dofollow · free
 - **[AI Scout](https://aiscout.net)** · DA 25 · dofollow · free
 - **[AI Tool Hunt](https://www.aitoolhunt.com)** · DA 24 · dofollow · free
+- **[UsefulShelf](https://usefulshelf.co)** · conditional dofollow · free + paid tier — Reviewed directory of useful apps, AI tools, and websites; dofollow review-page link with verified badge or $9 one-time Featured.
 
 ## Developer Tool Directories
 
