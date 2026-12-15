@@ -4,7 +4,7 @@
 
 Not every directory is worth your time. This list is filtered to **directories that actually link back to your site** — no nofollow-only, no dead listings. Sorted by category and tagged with domain authority so you can prioritize the highest-leverage submissions.
 
-**72 directories** curated and last updated **2026-05-16**. All entries verified for activity and tagged with Domain Rating, follow type, and pricing.
+**74 directories** curated and last updated **2026-05-16**. All entries verified for activity and tagged with Domain Rating, follow type, and pricing.
 
 ## Contents
 
@@ -115,6 +115,8 @@ Not every directory is worth your time. This list is filtered to **directories t
 - **[Easy With AI](https://easywithai.com)** · DA 27 · dofollow · free
 - **[AI Scout](https://aiscout.net)** · DA 25 · dofollow · free
 - **[AI Tool Hunt](https://www.aitoolhunt.com)** · DA 24 · dofollow · free
+- **[AITrustList](https://aitrustlist.com)** · DR · dofollow · free + paid tier — AI software directory ranked by estimated monthly visits and traffic growth, not paid placement — every entry carries named-editor pros and cons plus a last-verified date.
+- **[AIHuntList](https://aihuntlist.com)** · DR · dofollow · free + paid tier — AI product discovery platform: browse AI apps by category, tag and use case, with editor-reviewed listings.
 
 ## Developer Tool Directories
 
