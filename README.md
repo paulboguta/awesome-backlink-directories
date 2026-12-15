@@ -115,8 +115,8 @@ Not every directory is worth your time. This list is filtered to **directories t
 - **[Easy With AI](https://easywithai.com)** · DA 27 · dofollow · free
 - **[AI Scout](https://aiscout.net)** · DA 25 · dofollow · free
 - **[AI Tool Hunt](https://www.aitoolhunt.com)** · DA 24 · dofollow · free
-- **[AITrustList](https://aitrustlist.com)** · dofollow · free + paid tier — AI software directory ranked by estimated monthly visits and traffic growth, not paid placement — every entry carries named-editor pros and cons plus a last-verified date.
-- **[AIHuntList](https://aihuntlist.com)** · dofollow · free + paid tier — AI product discovery platform: browse AI apps by category, tag and use case, with editor-reviewed listings.
+- **[AITrustList](https://aitrustlist.com)** · DR · dofollow · free + paid tier — AI software directory ranked by estimated monthly visits and traffic growth, not paid placement — every entry carries named-editor pros and cons plus a last-verified date.
+- **[AIHuntList](https://aihuntlist.com)** · DR · dofollow · free + paid tier — AI product discovery platform: browse AI apps by category, tag and use case, with editor-reviewed listings.
 
 ## Developer Tool Directories
 
