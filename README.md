@@ -75,6 +75,7 @@ Not every directory is worth your time. This list is filtered to **directories t
 
 - **[AlternativeTo](https://alternativeto.net)** · DR 76 · dofollow · free — List as alternative to competitors.
 - **[SaaSHub](https://www.saashub.com)** · DR 76 · dofollow · free — Register then submit.
+- **[AffiliList](https://www.affililist.com/submit)** · DR 30+ · dofollow · paid ($39 one-time) · Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 - **[GoodFirms](https://www.goodfirms.co)** · DA 55 · dofollow · free + paid tier
 - **[Alternative.me](https://alternative.me)** · DA 55 · dofollow · free
 - **[SaaSWorthy](https://www.saasworthy.com)** · DR 52 · dofollow · free + paid tier
