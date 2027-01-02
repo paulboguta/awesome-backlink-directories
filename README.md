@@ -86,6 +86,7 @@ Not every directory is worth your time. This list is filtered to **directories t
 - **[Hive Index](https://thehiveindex.com)** · DA 31 · dofollow · free
 - **[GrowthJunkie](https://growthjunkie.com)** · DR 25 · dofollow · free
 - **[Nocode Devs](https://www.nocodedevs.com)** · DA 22 · dofollow · free
+- **[SponsorRadar](https://www.sponsorradar.io)** - Free ($0) podcast and newsletter media-kit directory with 5,000+ indexed shows and 0%-commission direct sponsor booking
 
 ## Software Review Sites
 
